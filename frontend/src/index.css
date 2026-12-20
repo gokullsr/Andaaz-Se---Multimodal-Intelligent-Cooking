@@ -1,0 +1,65 @@
+:root {
+  font-family: "Aptos", "Segoe UI", "Helvetica Neue", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+  color: #30291f;
+  background: #fbf8f2;
+
+  --ink: #30291f;
+  --muted: #71695d;
+  --muted-light: #928879;
+  --paper: #fffdf8;
+  --cream: #f5ebd8;
+  --orange: #d97743;
+  --orange-dark: #b75a30;
+  --orange-soft: #f7e5d7;
+  --orange-wash: #fbefe4;
+  --green: #718768;
+  --green-dark: #4f6848;
+  --green-soft: #e8eee3;
+  --border: #e9e2d7;
+  --border-strong: #d9cdbd;
+  --radius-card: 16px;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --shadow-card: 0 20px 55px rgba(67, 47, 28, 0.13);
+  --shadow-soft: 0 12px 35px rgba(67, 47, 28, 0.09);
+
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
